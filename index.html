@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Promoção semanal AEL</title>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #004aad;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .categoria-titulo {
+      text-align: center;
+      font-size: 1.5rem;
+      background-color: #e0ecff;
+      padding: 0.5rem;
+      border-radius: 10px;
+      grid-column: 1 / -1;
+    }
+
+    .produto {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 420px;
+    }
+
+    .produto:hover {
+      transform: scale(1.03);
+    }
+
+    .produto img {
+      height: 160px;
+      object-fit: contain;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+    }
+
+    .produto h3 {
+      font-size: 1.1rem;
+      margin: 0.5rem 0 0.3rem;
+      min-height: 48px;
+    }
+
+    .produto p {
+      margin: 0.3rem 0;
+      color: #555;
+      min-height: 36px;
+    }
+
+    .whatsapp-btn {
+      background-color: #25D366;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      cursor: pointer;
+      margin-top: 0.5rem;
+    }
+
+    .whatsapp-btn:hover {
+      background-color: #1ebe5c;
+    }
+
+    @media (max-width: 500px) {
+      .galeria {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+<style>
+  @media (max-width: 768px) {
+    header, .header, .topo, .cabecalho {
+      font-size: 80% !important;
+    }
+    nav, .menu, .navbar {
+      font-size: 80% !important;
+    }
+    h1, h2, h3 {
+      font-size: 90% !important;
+    }
+    body {
+      overflow-x: hidden;
+    }
+  }
+</style>
+<link rel="stylesheet" href="amazon-style.css">
+
+<link rel="stylesheet" href="index-style.css">
+
+</head>
+<body>
+
+<header class="header-amazon">
+  <div class="header-container">
+    <div class="header-logo" style="font-size:20px; font-weight:bold;">Petshop AEL</div>
+    <nav class="header-menus">
+      <a href="index.html">Promoção</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    
+  </div>
+</header>
+
+
+<!-- Mensagem de promoção encerrada -->
+<div id="mensagem-promocao-encerrada" style="display:none; text-align:center; padding: 2rem; font-size: 1.5rem; font-weight: bold; color: #ff0000;">
+  No momento nossa promoção semanal acabou, fique ligado para a próxima.
+</div>
+<!-- Promoção semanal -->
+<div id="promocao-semanal">
+<div style="text-align: center; font-size: 1.8rem; font-weight: bold; color: #004aad; padding: 20px 0;">
+    Promoção Semanal do dia 15/09 à 16/09.
+  </div>
+<section class="galeria">
+
+<h2 class="categoria-titulo">Cães</h2>
+
+<div class="produto">
+<img alt="Ração Flock dog 15kg" src="flockdog.png"/>
+<h3>Flock dog 15kg</h3>
+<p>Ração de carne sem corante para cães de pêlo baixo com 18% de proteína.</p> <br><br>
+<p><strong>R$ 59,90</strong></p>
+<button class="whatsapp-btn" onclick="enviarWhatsApp('https://wa.me/p/23995457383379275/5511997389130 *Por: 59,90*')">Comprar</button>
+</div>
+
+
+<div class="produto">
+<img alt="GOLDEN POWER TRAINING 15KG" src="powertrai.png"/>
+<h3>GOLDEN POWER TRAINING 15KG</h3>
+<p>Ração da Magnus para cães de porte médio com sabor frango sem corante, recomendada para o recondicionamento.</p> <br><br>
+<p><strong>R$ 174,90</strong></p>
+<button class="whatsapp-btn" onclick="enviarWhatsApp('https://wa.me/p/25336065422663275/5511997389130 *Por: 174,90*')">Comprar</button>
+</div>
+
+
+<div class="produto">
+<img alt="PREMIER FRANGO E ARROZ 15KG" src="premierpm.png"/>
+<h3>PREMIER FRANGO E ARROZ 15KG</h3>
+<p>No sabor de Frango e arroz, sem corante, para portes médios, com alto teor de proteína (25%) testada em várias raças e aprovada.</p> <br><br>
+<p><strong>R$ 239,90</strong></p>
+<button class="whatsapp-btn" onclick="enviarWhatsApp('https://wa.me/p/24437653465855120/5511997389130 *Por: 239,90*')">Comprar</button>
+</div>
+</section>
+<section class="galeria">
+
+<h2 class="categoria-titulo">Gatos</h2>
+
+
+<div class="produto">
+<img alt="FLOCK CAT MIX 10.1KG" src="flockcat.png"/>
+<h3>FLOCK CAT MIX 10.1KG</h3>
+<p>Nova no mercado, a flock cat tem se mostrado eficiente para vários lares, com 26% de proteína e sem corante.</p> <br><br><br>
+<p><strong>R$ 69,90</strong></p>
+<button class="whatsapp-btn" onclick="enviarWhatsApp('https://wa.me/p/24692391277024244/5511997389130 *Por: 69,90*')">Comprar</button>
+</div>
+
+
+<div class="produto">
+<img alt="Ração Gatan mix 10kg" src="gatan.png"/>
+<h3>Gatan mix 10kg</h3>
+<p>Com sabor mix, sem corante a gatan é uma ração balanceada com 26% de proteína, para não castrados.</p> <br><br><br>
+<p><strong>R$ 89,90</strong></p>
+<button class="whatsapp-btn" onclick="enviarWhatsApp('https://wa.me/p/10023124731117431/5511997389130 *Por: 89,90*')">Comprar</button>
+</div>
+
+
+<div class="produto">
+<img alt="Pet Cat Castrados 10kg" src="petcat.png"/>
+<h3>Pet Cat Castrados 10kg</h3>
+<p>Fornecida pela Primor, para gatos castrados sem corante, no sabor salmão, a pet cat é uma ração com alto teor de proteína bruta de 32%..</p> <br><br><br>
+<p><strong>R$ 109,90</strong></p> 
+<button class="whatsapp-btn" onclick="enviarWhatsApp('https://wa.me/p/23962364110082526/5511997389130 *Por: 109,90*')">Comprar</button>
+</div>
+</section>
+</div>
+<script>
+  function enviarWhatsApp(produto) {
+    const numero = "11997389130";
+    const mensagem = encodeURIComponent(`Olá, vi a promoção da ${produto}`);
+    const link = `https://wa.me/55${numero}?text=${mensagem}`;
+    window.open(link, '_blank');
+  }
+
+  // Script para mostrar/ocultar promoção baseado na data
+  const dataFinal = new Date("2025-09-16T23:59:59");
+  const hoje = new Date();
+
+  const secaoPromocao = document.getElementById("promocao-semanal");
+  const mensagemEncerrada = document.getElementById("mensagem-promocao-encerrada");
+
+  if (hoje > dataFinal) {
+    if (secaoPromocao) secaoPromocao.style.display = "none";
+    if (mensagemEncerrada) mensagemEncerrada.style.display = "block";
+  }
+</script>
+<footer style="text-align:center; padding: 20px; font-size: 14px; background-color: #f2f2f2;">
+  Todos os Direitos Reservados 2025
+</footer>
+</body>
+</html>

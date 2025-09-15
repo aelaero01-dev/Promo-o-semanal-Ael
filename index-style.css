@@ -1,0 +1,103 @@
+/* ===== Estilos exclusivos para index.html ===== */
+
+/* Galeria */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Título das categorias */
+.categoria-titulo {
+  text-align: center;
+  font-size: 1.6rem;
+  background-color: #e0ecff;
+  padding: 0.7rem;
+  border-radius: 12px;
+  grid-column: 1 / -1;
+  font-weight: bold;
+  color: #004aad;
+}
+
+/* Card de produto */
+.produto {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: auto; /* Ajuste automático ao conteúdo */
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.produto:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Imagem */
+.produto img {
+  height: 180px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+/* Nome do produto */
+.produto h3 {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  min-height: 48px;
+  color: #222;
+}
+
+/* Descrição */
+.produto p {
+  margin: 0.5rem 0;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Preço destacado */
+.produto p strong {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-size: 1.3rem;
+  color: #004aad;
+}
+
+/* Botão WhatsApp */
+.whatsapp-btn {
+  background-color: #25D366;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 1rem;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1ebe5c;
+  transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .produto img {
+    height: 150px;
+  }
+}
